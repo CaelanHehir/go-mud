@@ -1,4 +1,4 @@
-module tap
+module go-mud
 
 go 1.27.4
 

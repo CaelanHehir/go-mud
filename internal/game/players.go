@@ -3,8 +3,8 @@ package game
 import (
 	"slices"
 	"strings"
-	"tap/internal/world"
-	"tap/protocol"
+	"go-mud/internal/world"
+	"go-mud/protocol"
 )
 
 // TODO: Add correct error type for missing target in InspectTarget

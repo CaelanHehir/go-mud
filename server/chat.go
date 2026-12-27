@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"slices"
 	"strings"
-	"tap/protocol"
+	"go-mud/protocol"
 )
 
 type Chat struct {

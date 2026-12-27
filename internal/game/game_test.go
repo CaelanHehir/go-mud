@@ -7,8 +7,8 @@ import (
 	"slices"
 	"sync"
 	"sync/atomic"
-	"tap/internal/world"
-	"tap/protocol"
+	"go-mud/internal/world"
+	"go-mud/protocol"
 	"testing"
 	"time"
 )

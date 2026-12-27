@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"strings"
-	"tap/internal/world"
+	"go-mud/internal/world"
 )
 
 func ParseEvent(eventMessage string) string {

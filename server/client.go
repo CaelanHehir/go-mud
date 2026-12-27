@@ -7,8 +7,8 @@ import (
 	"io"
 	"net"
 	"sync"
-	"tap/internal/world"
-	"tap/protocol"
+	"go-mud/internal/world"
+	"go-mud/protocol"
 	"time"
 )
 

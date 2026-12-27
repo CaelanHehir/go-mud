@@ -1,5 +1,5 @@
 // Patch les erreur UTF-8 levee par les func dans Group
-// quand on lache un objet equippé changer l'erreur en ITEM_EQUIPPED drop item.odd_attire - ERR 404 ITEM_NOT_IN_INVENTOR
+// quand on lache un objet equippÃ© changer l'erreur en ITEM_EQUIPPED drop item.odd_attire - ERR 404 ITEM_NOT_IN_INVENTOR
 package main
 
 import (
@@ -8,7 +8,7 @@ import (
 	"errors"
 	"fmt"
 	"strings"
-	"tap/protocol"
+	"go-mud/protocol"
 )
 
 func (s *Server) login(msg string, client *Client) error {

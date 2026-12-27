@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 	"slices"
-	"tap/internal/world"
+	"go-mud/internal/world"
 )
 
 // Broadcast event all players in a room except the one at the origin of the action

@@ -1,6 +1,6 @@
 package game
 
-import "tap/internal/world"
+import "go-mud/internal/world"
 
 func (g *Game) ChangePlayerLocation(player *world.Player, destination *world.Room) {
 	player.CurrentRoomID = destination.ID

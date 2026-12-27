@@ -6,7 +6,7 @@ import (
 	"slices"
 	"strconv"
 	"strings"
-	"tap/internal/world"
+	"go-mud/internal/world"
 )
 
 func ParseAction(actionMessage string) string {
@@ -159,7 +159,7 @@ func parseJSONObject(raw string) string {
 
 func formatRoomInfo(info world.RFCRoomInfo) string {
 	var b strings.Builder
-	fmt.Fprintf(&b, "─── %s ───\n", info.Room.Name)
+	fmt.Fprintf(&b, "â”€â”€â”€ %s â”€â”€â”€\n", info.Room.Name)
 	if info.Room.Description != "" {
 		fmt.Fprintf(&b, "%s\n", info.Room.Description)
 	}
@@ -291,7 +291,7 @@ func formatPlayerStatus(s world.RFCPlayerStatus) string {
 
 func formatInspection(i world.RFCInspection) string {
 	var b strings.Builder
-	fmt.Fprintf(&b, "─── %s (%s) ───\n", i.Name, i.TargetType)
+	fmt.Fprintf(&b, "â”€â”€â”€ %s (%s) â”€â”€â”€\n", i.Name, i.TargetType)
 	if i.Description != "" {
 		fmt.Fprintf(&b, "%s\n", i.Description)
 	}

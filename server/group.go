@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"slices"
 	"strings"
-	"tap/protocol"
+	"go-mud/protocol"
 )
 
 func (s *Server) handleGroup(c *Client, m string) error {

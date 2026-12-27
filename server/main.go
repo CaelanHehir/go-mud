@@ -8,8 +8,8 @@ import (
 	"os/signal"
 	"sync"
 	"syscall"
-	"tap/internal/game"
-	"tap/internal/world"
+	"go-mud/internal/game"
+	"go-mud/internal/world"
 	"time"
 )
 

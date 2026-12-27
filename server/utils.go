@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log/slog"
 	"os"
-	"tap/protocol"
+	"go-mud/protocol"
 	"time"
 )
 
@@ -13,7 +13,7 @@ var InfLogger = slog.New(slog.NewJSONHandler(os.Stdout, nil))
 var ErrLogger = slog.New(slog.NewJSONHandler(os.Stderr, nil))
 
 func printLaunching() {
-	fmt.Println("[LAUNCHING TAP SERVER]")
+	fmt.Println("[LAUNCHING GOMUD SERVER]")
 	time.Sleep(500 * time.Millisecond)
 	for range 3 {
 		fmt.Print(".")

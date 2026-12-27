@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 	"sync"
-	"tap/internal/world"
+	"go-mud/internal/world"
 	"time"
 )
 

@@ -3,7 +3,7 @@ package game
 import (
 	"slices"
 	"strings"
-	"tap/protocol"
+	"go-mud/protocol"
 )
 
 func (g *Game) GetGroupMembers(groupID string) ([]string, error) {

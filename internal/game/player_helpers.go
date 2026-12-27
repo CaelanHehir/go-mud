@@ -2,7 +2,7 @@ package game
 
 import (
 	"strings"
-	"tap/internal/world"
+	"go-mud/internal/world"
 )
 
 func buildItemInspection(item *world.Item) *world.RFCInspection {

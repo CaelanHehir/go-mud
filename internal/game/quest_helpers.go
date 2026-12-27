@@ -2,8 +2,8 @@ package game
 
 import (
 	"slices"
-	"tap/internal/world"
-	"tap/protocol"
+	"go-mud/internal/world"
+	"go-mud/protocol"
 )
 
 func hasCompletedPrerequisites(player *world.Player, quest *world.Quest) bool {

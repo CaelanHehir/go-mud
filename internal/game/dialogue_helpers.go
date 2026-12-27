@@ -2,7 +2,7 @@ package game
 
 import (
 	"slices"
-	"tap/internal/world"
+	"go-mud/internal/world"
 )
 
 func (g *Game) getNPCDialogue(player *world.Player, NPC *world.NPC) string {

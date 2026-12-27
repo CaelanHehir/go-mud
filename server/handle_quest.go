@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"slices"
 	"strings"
-	"tap/protocol"
+	"go-mud/protocol"
 )
 
 func (s *Server) handleQuest(c *Client, m string) error {

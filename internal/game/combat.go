@@ -4,8 +4,8 @@ import (
 	"math/rand"
 	"slices"
 	"strings"
-	"tap/internal/world"
-	"tap/protocol"
+	"go-mud/internal/world"
+	"go-mud/protocol"
 )
 
 // Player action

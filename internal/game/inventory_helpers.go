@@ -1,6 +1,6 @@
 package game
 
-import "tap/internal/world"
+import "go-mud/internal/world"
 
 func removeFromInventory(player *world.Player, itemID string) {
 	player.Inventory[itemID]--

@@ -2,8 +2,8 @@ package game
 
 import (
 	"strings"
-	"tap/internal/world"
-	"tap/protocol"
+	"go-mud/internal/world"
+	"go-mud/protocol"
 )
 
 // TODO:

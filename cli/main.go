@@ -8,7 +8,7 @@ import (
 	"net"
 	"os"
 	"strings"
-	"tap/cli/parsing"
+	"go-mud/cli/parsing"
 
 	"golang.org/x/term"
 )
